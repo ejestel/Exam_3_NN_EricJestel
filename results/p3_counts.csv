@@ -1,0 +1,5 @@
+split,sports,science,politics,Total
+train,240,240,240,720
+validation,60,60,60,180
+test,100,100,100,300
+Total,400,400,400,1200
